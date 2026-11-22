@@ -1,0 +1,33 @@
+/* "How it's made" section styles */
+.how-header {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.how-header-made {
+  color: #FD9222;
+}
+
+.made h3 {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.made li {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+}
+
+.made li::marker {
+  content: "\2022";
+  color: #4C4C4C;
+  width: 8px;
+  height: 8px;
+}

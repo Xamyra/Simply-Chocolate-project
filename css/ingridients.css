@@ -1,0 +1,36 @@
+/* Section ingridients styles */
+.ingridients-header {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ing-header-taste {
+  color: #FD9222;
+}
+
+.ingridients-badge {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+  list-style: none;
+}
+
+.back-orange {
+  background-color: #FD9222;
+  color: #FFFFFF;
+}
+
+.back-white {
+  background-color: #FFFFFF;
+  color: #111;
+}
+
+.back-blue {
+  background-color: #1E1823;
+  color: #FFFFFF;
+}

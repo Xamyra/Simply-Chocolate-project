@@ -1,0 +1,46 @@
+/* footer styles */
+.footer {
+  background-color: #1E1823;
+}
+
+.footer li {
+  list-style: none;
+}
+
+.footer-description {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+}
+
+.footer-desc-chocolate {
+  color: #FD9222;
+}
+
+.footer-badge {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+
+.footer .contacts a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+
+.list-nav a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}

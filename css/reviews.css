@@ -1,0 +1,44 @@
+/* reviews section styles */
+.reviews li {
+  list-style: none;
+}
+
+.reviews-header {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.reviews-header-chocolate {
+  color: #FD9222;
+}
+
+.reviews h3 {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.reviews p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.reviews-btn {
+  border: 1px solid #FD9222;
+  color: #111;
+  background-color: transparent;
+}
+
+.reviews-btn:hover,
+.reviews-btn:focus {
+  color: #FFFFFF;
+  background-color: #FD9222;
+}

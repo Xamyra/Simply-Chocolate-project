@@ -1,0 +1,13 @@
+/* Section benefits styles */
+.benefits-section h3 {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.benefits-section p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+}

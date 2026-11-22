@@ -1,0 +1,20 @@
+/* Header styles (logo, navigation, social-networks) */
+.header-logo {
+  font-weight: 700;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 20px;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+}
+
+.nav-badge {
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  line-height: 18px;
+}
+
+.nav-badge.home {
+  color: #FD9222;
+}
