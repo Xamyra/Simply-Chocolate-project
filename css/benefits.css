@@ -1,13 +1,24 @@
 /* Section benefits styles */
-.benefits-section h3 {
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 24px;
+.benefits-section {
+  padding: 50px 0;
+  background: #1e1823;
 }
 
-.benefits-section p {
+.benefits-header {
+  display: none;
+}
+
+.benefits-desc-title {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33333;
+  color: #fff;
+}
+
+.benefits-desc-text {
   font-weight: 400;
   font-size: 14px;
-  line-height: 18px;
+  line-height: 1.28571;
   letter-spacing: -0.02em;
+  color: rgba(255, 255, 255, 0.7);
 }

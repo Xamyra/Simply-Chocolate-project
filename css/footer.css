@@ -1,46 +1,64 @@
 /* footer styles */
 .footer {
-  background-color: #1E1823;
+  background-color: #1e1823;
+}
+
+.footer-description {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.21429;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.footer-desc-chocolate {
+  color: #fd9222;
 }
 
 .footer li {
   list-style: none;
 }
 
-.footer-description {
-  font-weight: 500;
-  font-size: 28px;
-  line-height: 34px;
-  letter-spacing: -0.03em;
-  color: #FFFFFF;
-}
-
-.footer-desc-chocolate {
-  color: #FD9222;
-}
-
 .footer-badge {
   font-weight: 600;
   font-size: 14px;
-  line-height: 18px;
+  line-height: 1.28571;
   letter-spacing: -0.02em;
-  color: #FFFFFF;
+  color: #fff;
 }
 
-.footer .contacts a {
+.footer-soc-networks-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+}
+
+.footer-contacts-title {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.28571;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.footer-contacts-link {
   text-decoration: none;
   font-weight: 600;
   font-size: 14px;
   line-height: 18px;
   letter-spacing: -0.02em;
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 .list-nav a {
-  text-decoration: none;
   font-weight: 500;
   font-size: 14px;
-  line-height: 18px;
+  line-height: 1.28571;
   letter-spacing: -0.02em;
-  color: #FFFFFF;
+  color: #fff;
 }

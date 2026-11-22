@@ -1,5 +1,13 @@
 /* "How it's made" section styles */
-.how-header {
+.made-section {
+  padding: 60px 0;
+}
+
+.made-container {
+  padding: 0 16px;
+}
+
+.made-header {
   font-weight: 600;
   font-size: 24px;
   line-height: 28px;
@@ -8,26 +16,24 @@
   text-transform: uppercase;
 }
 
-.how-header-made {
-  color: #FD9222;
+.made-header-made {
+  color: #fd9222;
 }
 
-.made h3 {
+.made-list-header {
   font-weight: 600;
   font-size: 18px;
   line-height: 24px;
 }
 
-.made li {
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 18px;
-  letter-spacing: -0.02em;
+.made-list {
+  list-style-type: disc;
 }
 
-.made li::marker {
-  content: "\2022";
-  color: #4C4C4C;
-  width: 8px;
-  height: 8px;
+.made-list-item {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.28571;
+  letter-spacing: -0.02em;
+  color: #111;
 }

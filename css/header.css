@@ -3,18 +3,32 @@
   font-weight: 700;
   font-style: italic;
   font-size: 18px;
-  line-height: 20px;
-  text-transform: uppercase;
+  line-height: 1.11111;
   letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #111;
 }
 
 .nav-badge {
   font-weight: 500;
   font-size: 14px;
+  line-height: 1.28571;
   letter-spacing: -0.02em;
-  line-height: 18px;
+  color: #111;
 }
 
 .nav-badge.home {
-  color: #FD9222;
+  color: #fd9222;
+}
+
+.social-networks-item {
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  border-radius: 10px;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }

@@ -1,8 +1,12 @@
 body {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 14px;
   letter-spacing: 0.02em;
   background-color: #fafafa;
+}
+
+a {
+  text-decoration: none;
 }
 
 ul,
@@ -24,7 +28,7 @@ address {
 .btn {
   font-weight: 600;
   font-size: 14px;
-  line-height: 18px;
+  line-height: 1.28571;
   border-radius: 100px;
   padding: 14px 40px;
 }

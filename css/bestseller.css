@@ -1,25 +1,30 @@
 /* bestseller section styles */
-.bestseller li {
-  list-style: none;
+.bestseller-section {
+  padding: 60px 0;
+}
+
+.bestseller-container {
+  padding: 0 16px;
 }
 
 .bestseller-header {
   font-weight: 600;
   font-size: 24px;
-  line-height: 28px;
+  line-height: 1.16667;
   letter-spacing: -0.03em;
   text-align: center;
   text-transform: uppercase;
 }
 
 .bestsell-header-top {
-  color: #FD9222;
+  color: #fd9222;
 }
 
-.bestseller h3 {
+.bestseller-description {
   font-weight: 600;
   font-size: 18px;
-  line-height: 24px;
+  line-height: 1.33333;
   text-align: center;
   text-transform: uppercase;
+  color: #111;
 }

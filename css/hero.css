@@ -1,47 +1,60 @@
 /* Hero section styles */
 .hero-section {
-  background-color: #11111166;
+  padding: 0 16px 80px 16px;
+  height: 600px;
+  /* max-width: 1168px; */
 }
 
+.hero-container {
+  border-radius: 30px;
+  padding: 380px 40px 40px;
+  /* width: 1136px; */
+  /* height: 600px; */
+
+  background: rgba(17, 17, 17, 0.4);
+}
+
+/* Стилізація тексту заголовка */
 .hero-header {
   font-weight: 500;
   font-size: 28px;
   line-height: 34px;
   letter-spacing: -0.03em;
+  line-height: 1.21429;
+  color: #fff;
 }
 
-
-
-.hero-badge {
-  text-decoration: none;
-  font-weight: 500;
-  font-size: 14px;
-  line-height: 18px;
-  letter-spacing: -0.02em;
-  color: #FFFFFF;
-}
-
-.buy-now {
-  background-color: #FD9222;
+/* Стилізація кнопки купівлі */
+.hero-buy-btn {
+  background-color: #fd9222;
   border: none;
   color: #fff;
 }
 
-.buy-now:hover,
-.buy-now:focus {
-  background-color: #FD92221A;
-  color: #FD9222;
-  border: none;
+.hero-buy-btn:hover,
+.hero-buy-btn:focus {
+  background: rgba(253, 146, 34, 0.1);
+  color: #fd9222;
 }
 
-.hero-how {
-  border: 1px solid #FFFFFF;
-  color: #FFFFFF;
+/* Стилізація кнопки-посилання на секцію "how" */
+.hero-how-btn {
+  border: 1px solid #ffffff;
+  color: #ffffff;
   background-color: transparent;
 }
 
-.hero-how:hover,
-.hero-how:focus {
-  color: #FD9222;
-  border: 1px solid #FD9222;
+.hero-how-btn:hover,
+.hero-how-btn:focus {
+  color: #fd9222;
+  border: 1px solid #fd9222;
+}
+
+/* Стилізація кнопки для скролу вниз */
+.hero-badge {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+  letter-spacing: -0.02em;
+  color: #ffffff;
 }

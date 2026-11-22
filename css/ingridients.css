@@ -1,15 +1,24 @@
 /* Section ingridients styles */
+.ingridients-section {
+  padding: 120px 0 60px;
+}
+
+.ingredients-container {
+  padding: 0 16px;
+}
+
 .ingridients-header {
   font-weight: 600;
   font-size: 24px;
-  line-height: 28px;
+  line-height: 1.16667;
   letter-spacing: -0.03em;
   text-align: center;
   text-transform: uppercase;
+  color: #111;
 }
 
-.ing-header-taste {
-  color: #FD9222;
+.ingr-header-taste {
+  color: #fd9222;
 }
 
 .ingridients-badge {
@@ -21,16 +30,16 @@
 }
 
 .back-orange {
-  background-color: #FD9222;
-  color: #FFFFFF;
+  background-color: #fd9222;
+  color: #ffffff;
 }
 
 .back-white {
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   color: #111;
 }
 
 .back-blue {
-  background-color: #1E1823;
-  color: #FFFFFF;
+  background-color: #1e1823;
+  color: #ffffff;
 }
