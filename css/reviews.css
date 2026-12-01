@@ -1,14 +1,11 @@
 /* reviews section styles */
 .reviews-section {
-  padding: 60px 16px 120px;
-  text-align: center;
-}
-
-.reviews li {
-  list-style: none;
+  padding: 60px 0 120px;
 }
 
 .reviews-header {
+  margin-bottom: 90px;
+
   font-weight: 600;
   font-size: 24px;
   line-height: 1.16667;
@@ -24,26 +21,34 @@
 
 .reviews-list {
   display: flex;
+  flex-wrap: wrap;
   gap: 28px;
-  text-align: center;
-  justify-content: center;
 
-  margin: 90px 0;
+  margin-bottom: 90px;
 }
 
 .reviews-list-item {
-  border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 16px;
-  padding: 56px 24px 24px;
-  width: calc((100% - 56px) / 3);
-  height: 200px;
-  box-shadow: 0 4px 10px 0 rgba(17, 17, 17, 0.1);
-  background: #fff;
-
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: end;
+  justify-content: flex-start;
+
+  position: relative;
+
+  padding: 56px 24px 24px;
+  width: calc((100% - 56px) / 3);
+  height: 200px;
+
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 10px 0 rgba(17, 17, 17, 0.1);
+  background: #fff;
+}
+
+.reviews-image {
+  position: absolute;
+  top: 0;
+  transform: translateY(-50%);
 }
 
 .reviews-name {
@@ -52,9 +57,13 @@
   line-height: 1.33333;
   text-align: center;
   color: #111;
+
+  margin-bottom: 24px;
 }
 
 .reviews-comment {
+  display: inline-block;
+
   font-weight: 400;
   font-size: 14px;
   line-height: 1.28571;
@@ -64,13 +73,15 @@
 }
 
 .reviews-btn {
-  border: 1px solid #fd9222;
-  border-radius: 100px;
+  display: block;
+  margin: 0 auto;
   padding: 14px 40px;
   width: 190px;
   height: 46px;
 
   background-color: transparent;
+  border: 1px solid #fd9222;
+  border-radius: 100px;
 }
 
 .reviews-btn:hover,

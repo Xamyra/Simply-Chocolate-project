@@ -1,13 +1,13 @@
 /* Section ingridients styles */
 .ingridients-section {
-  padding: 120px 0 60px;
+  padding-top: 120px;
 }
 
-.ingredients-container {
-  padding: 0 16px;
-}
+/* стилізація заголовка секції */
+.ingridients-title {
+  max-width: 412px;
+  margin: 0 auto 50px;
 
-.ingridients-header {
   font-weight: 600;
   font-size: 24px;
   line-height: 1.16667;
@@ -21,25 +21,63 @@
   color: #fd9222;
 }
 
-.ingridients-badge {
+/* стилі елементів списку інградієнтів */
+.ingridients-list {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 32px;
+}
+
+.ingridients-item {
+  position: relative;
+
+  border-radius: 15px;
+  padding: 28px 24px;
+  width: 260px;
+  height: 270px;
+  min-width: 260px;
+  max-width: 260px;
+  border: 1px solid transparent;
+
   font-weight: 600;
   font-size: 14px;
   line-height: 18px;
   letter-spacing: -0.02em;
   list-style: none;
+
+  width: calc((100% - 96px) / 4);
 }
 
-.back-orange {
-  background-color: #fd9222;
-  color: #ffffff;
+.ingridients-item-btn {
+  position: absolute;
+  display: block;
+  top: 14px;
+  right: 14px;
+
+  padding: 0;
+  border: none;
+  background-color: transparent;
 }
 
-.back-white {
-  background-color: #ffffff;
+.ingridients-item:nth-child(2n) {
+  border: 1px solid #fd9222;
   color: #111;
 }
 
-.back-blue {
+.ingridients-item:nth-child(4n + 1) {
+  background-color: #fd9222;
+  color: #fff;
+  border: 1px solid transparent;
+}
+
+.ingridients-item:nth-child(4n + 3) {
   background-color: #1e1823;
   color: #ffffff;
+}
+
+/* Стилі зображень */
+
+.ingridients-badge-img {
+  margin-bottom: 36px;
 }

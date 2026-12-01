@@ -1,4 +1,16 @@
 /* Header styles (logo, navigation, social-networks) */
+
+/* стилізація контейнера */
+header {
+  padding: 24px 0;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+}
+
+/* стилізація заголовка та списків */
 .header-logo {
   font-weight: 700;
   font-style: italic;
@@ -7,9 +19,29 @@
   letter-spacing: -0.03em;
   text-transform: uppercase;
   color: #111;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
 
-.nav-badge {
+/* стилізація елементів списку навігації */
+.main-menu {
+  margin-left: auto;
+  margin-right: 122px;
+}
+
+.main-menu-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.main-menu-link {
+  position: relative;
+  display: block;
+  padding: 11px 0;
+
   font-weight: 500;
   font-size: 14px;
   line-height: 1.28571;
@@ -17,18 +49,48 @@
   color: #111;
 }
 
-.nav-badge.home {
-  color: #fd9222;
+.main-menu-link.current::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+
+  border-radius: 2px;
+  background-color: #fd9222;
 }
 
-.social-networks-item {
-  border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 10px;
-  padding: 8px;
+/* стилізація елементів списку контактів */
+.header-socials-list {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-socials-item {
   width: 40px;
   height: 40px;
+}
 
+.header-socials-link {
   display: flex;
   align-items: center;
   justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  border-radius: 10px;
+}
+
+.header-socials-image {
+  color: #111;
+}
+
+.socials-link:hover > .header-socials-image,
+.socials-link:focus > .header-socials-image {
+  color: #fd9222;
 }

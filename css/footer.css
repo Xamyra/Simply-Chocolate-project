@@ -1,9 +1,19 @@
 /* footer styles */
 .footer {
   background-color: #1e1823;
+  padding: 50px 0;
+}
+
+.footer-top {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0 0 48px;
+
+  display: flex;
 }
 
 .footer-description {
+  max-width: 300px;
+
   font-weight: 500;
   font-size: 28px;
   line-height: 1.21429;
@@ -15,16 +25,25 @@
   color: #fd9222;
 }
 
-.footer li {
-  list-style: none;
+/* Social networks block */
+.footer-networks-container {
+  margin-left: auto;
+  margin-right: 90px;
 }
 
-.footer-badge {
+.footer-networks-title {
   font-weight: 600;
   font-size: 14px;
   line-height: 1.28571;
   letter-spacing: -0.02em;
   color: #fff;
+
+  margin-bottom: 14px;
+}
+
+.footer-networks-list {
+  display: flex;
+  gap: 14px;
 }
 
 .footer-soc-networks-item {
@@ -38,7 +57,10 @@
   height: 40px;
 }
 
+/* Contacts block */
 .footer-contacts-title {
+  margin-bottom: 14px;
+
   font-weight: 600;
   font-size: 14px;
   line-height: 1.28571;
@@ -55,7 +77,25 @@
   color: #ffffff;
 }
 
-.list-nav a {
+.footer-contacts-item:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+/* Navigation block */
+.footer-bottom {
+  padding: 24px 0 0;
+}
+
+.footer-menu {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-menu-link {
+  display: block;
+  padding: 11px 0;
+
   font-weight: 500;
   font-size: 14px;
   line-height: 1.28571;

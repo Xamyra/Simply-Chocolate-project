@@ -1,5 +1,6 @@
-@import url('./header.css');
-@import url('./hero.css');
+@import './common.css';
+@import './header.css';
+@import './hero.css';
 @import './benefits.css';
 @import './ingridients.css';
 @import './made.css';
@@ -7,4 +8,3 @@
 @import './bestseller.css';
 @import './reviews.css';
 @import './footer.css';
-@import './common.css';

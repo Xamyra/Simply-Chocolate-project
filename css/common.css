@@ -3,10 +3,21 @@ body {
   font-size: 14px;
   letter-spacing: 0.02em;
   background-color: #fafafa;
+  margin: 0;
 }
 
 a {
   text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
 }
 
 ul,
@@ -25,10 +36,48 @@ address {
   font-style: normal;
 }
 
+img {
+  display: block;
+}
+
 .btn {
   font-weight: 600;
   font-size: 14px;
   line-height: 1.28571;
   border-radius: 100px;
   padding: 14px 40px;
+}
+
+.container {
+  max-width: 1168px;
+  padding: 0 16px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Відступ для заголовків секцій */
+.section-title {
+  margin-bottom: 50px;
+}
+
+/* Стилізація станів hower та focus для елементів навігації (header + footer) */
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.current {
+  color: #fd9222;
 }

@@ -1,39 +1,75 @@
-/* "How it's made" section styles */
-.made-section {
-  padding: 60px 0;
-}
-
-.made-container {
-  padding: 0 16px;
-}
-
-.made-header {
+/* стилізація заголовка секції */
+.made-title {
   font-weight: 600;
   font-size: 24px;
   line-height: 28px;
   letter-spacing: -0.03em;
   text-align: center;
   text-transform: uppercase;
+
+  margin-bottom: 50px;
 }
 
-.made-header-made {
+.title-made {
   color: #fd9222;
 }
 
-.made-list-header {
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 24px;
+/* розміщення flex блоків з контентом секції */
+.made-wrapper {
+  display: flex;
+  gap: 20px;
 }
 
-.made-list {
-  list-style-type: disc;
+/* стилізація зображення секції */
+.made-wrapper-img {
+  border-radius: 16px;
+  overflow: hidden;
+
+  /* flex-shrink: 0; */
+}
+
+/* стилізація блоку списку */
+.block-made-list {
+  border-radius: 15px;
+  padding: 32px;
+  width: 516px;
+  background: #fff;
+}
+
+.made-list-title {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33;
+
+  max-width: 355px;
+  margin-bottom: 28px;
 }
 
 .made-list-item {
+  display: flex;
+  gap: 8px;
+
   font-weight: 400;
   font-size: 14px;
   line-height: 1.28571;
   letter-spacing: -0.02em;
   color: #111;
+}
+
+.made-list-item:not(:last-child) {
+  margin-bottom: 24px;
+}
+
+.made-list-item::before {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin-top: 5px;
+
+  border-radius: 100%;
+  background-color: #4c4c4c;
+  border: 1px solid #eceded;
+
+  flex-shrink: 0;
 }
